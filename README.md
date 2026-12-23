@@ -14,6 +14,10 @@
 
 ## 📊 1. Impacto y Arquitectura de la Solución
 
+### 🏗️ Arquitectura General de la Solución
+
+![Arquitectura de la solución: Conecta Company](./evidence/arquitectura-conecta-company.svg)
+
 | Dimensión | Implementación y Resultado |
 | :--- | :--- |
 | **Frontend (Amazon S3)** | Sitio web estático público alojado en el bucket `conecta-company-judith-grau-2026` (`us-east-1`) con el widget de chat de Amazon Connect embebido. |
@@ -119,5 +123,4 @@ Este repositorio tiene **fines educativos y de portafolio profesional**. No cont
 ## 🌐 6. Sitio en Vivo y Demo
 
 - **Sitio público (S3):** [http://conecta-company-judith-grau-2026.s3-website-us-east-1.amazonaws.com](http://conecta-company-judith-grau-2026.s3-website-us-east-1.amazonaws.com)
-- **Video de demostración:*** **Video de demostración:** [Ver demo de Conecta Company (Google Drive)](https://drive.google.com/file/d/1bD1O0ZeAQxSS48R6Doe4rnbCPUHktlYf/view?usp=drive_link)
-[![Ver Demo en Video](https://img.shields.io/badge/Ver_Demo-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1bD1O0ZeAQxSS48R6Doe4rnbCPUHktlYf/view?usp=drive_link)
+- **Video de demostración:** [![Ver Demo en Video](https://img.shields.io/badge/Ver_Demo-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1bD1O0ZeAQxSS48R6Doe4rnbCPUHktlYf/view?usp=drive_link)
