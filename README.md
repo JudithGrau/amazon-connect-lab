@@ -6,6 +6,8 @@
 ![Idioma](https://img.shields.io/badge/Locale-es--419-blue?style=for-the-badge)
 ![AWS Free Tier](https://img.shields.io/badge/FinOps-AWS_Free_Tier-success?style=for-the-badge)
 
+![Portada Amazon Connect Developer Academy - Judith Grau](./evidence/portada-conecta-company.jpeg)
+
 **Autora:** Judith Grau — AWS Certified Cloud Practitioner | Estudiante de Desarrollo de Software (IFTS N° 29) | AWS Women in Cloud  
 **Programa:** Amazon Connect Developer Academy (LATAM)  
 **Repositorio base de referencia:** [In2clouds-Brazil/aws-connect-challenge-latam](https://github.com/In2clouds-Brazil/aws-connect-challenge-latam)
@@ -34,6 +36,7 @@
 amazon-connect-lab/
 ├── sitio-s3/                 # Sitio estático final (index.html + styles.css) con el widget de chat integrado
 ├── evidence/                 # Capturas de evidencia (flujo, sitio S3, pruebas en vivo, métricas y casos de borde)
+├── badges/                   # Insignias AWS Knowledge obtenidas en la Amazon Connect Developer Academy
 └── README.md                 # Documentación principal del proyecto
 ```
 
@@ -124,3 +127,15 @@ Este repositorio tiene **fines educativos y de portafolio profesional**. No cont
 
 - **Sitio público (S3):** [http://conecta-company-judith-grau-2026.s3-website-us-east-1.amazonaws.com](http://conecta-company-judith-grau-2026.s3-website-us-east-1.amazonaws.com)
 - **Video de demostración:** [![Ver Demo en Video](https://img.shields.io/badge/Ver_Demo-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1bD1O0ZeAQxSS48R6Doe4rnbCPUHktlYf/view?usp=drive_link)
+
+---
+
+## 🏅 Insignias Obtenidas
+
+<p align="center">
+  <img src="./badges/1-aws-knowledge-amazon-connect-fundamentals-training-.png" alt="AWS Knowledge: Amazon Connect Fundamentals" width="135" />
+  <img src="./badges/2-aws-knowledge-amazon-connect-ai-fundamentals-traini.png" alt="AWS Knowledge: Amazon Connect AI Fundamentals" width="135" />
+  <img src="./badges/3-aws-knowledge-amazon-connect-reporting-analytics-tr.png" alt="AWS Knowledge: Amazon Connect Reporting & Analytics" width="135" />
+  <img src="./badges/4-aws-knowledge-amazon-connect-communications-special.png" alt="AWS Knowledge: Amazon Connect Communications Specialist" width="135" />
+  <img src="./badges/5-aws-knowledge-amazon-connect-developer-training-bad.png" alt="AWS Knowledge: Amazon Connect Developer" width="135" />
+</p>
