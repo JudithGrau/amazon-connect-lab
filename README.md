@@ -119,4 +119,5 @@ Este repositorio tiene **fines educativos y de portafolio profesional**. No cont
 ## 🌐 6. Sitio en Vivo y Demo
 
 - **Sitio público (S3):** [http://conecta-company-judith-grau-2026.s3-website-us-east-1.amazonaws.com](http://conecta-company-judith-grau-2026.s3-website-us-east-1.amazonaws.com)
-- **Video de demostración:** <!-- TODO: pegar enlace de YouTube --> _Próximamente._
+- **Video de demostración:*** **Video de demostración:** [Ver demo de Conecta Company (Google Drive)](https://drive.google.com/file/d/1bD1O0ZeAQxSS48R6Doe4rnbCPUHktlYf/view?usp=drive_link)
+[![Ver Demo en Video](https://img.shields.io/badge/Ver_Demo-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1bD1O0ZeAQxSS48R6Doe4rnbCPUHktlYf/view?usp=drive_link)
